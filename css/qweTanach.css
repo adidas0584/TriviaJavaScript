@@ -1,0 +1,157 @@
+body {
+    background-image: url("../img/03093b24-804d-4247-8e63-5083b609dfb1.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+/* מיכל ראשי שמכיל את הטיימר, הניקוד והמשחק */
+#game-container {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+/* מיכל המשחק (שאלות ותשובות) */
+#base {
+    width: 700px;
+    min-height: 500px;
+    background-color: rgba(255, 255, 255, 0.8); /* לבן עם שקיפות של 80% */
+    border-radius: 20px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3); /* צל עדין */
+}
+/* שאלות */
+#question {
+    font-size: 22px; 
+    color: #00cfff; /* תכלת יפה */
+    text-align: center;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    font-weight: 600;
+    padding: 12px 18px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    background-color: rgba(255, 255, 255, 0.8); /* רקע כהה עדין לשיפור קריאות */
+}
+
+/* תשובות */
+#answers {
+    display: grid;
+    grid-template-columns: 1fr 1fr;  /* 2 בכל שורה */
+    gap: 15px;
+    width: 100%;
+    margin-left: 50px;
+}
+
+#answers h1 {
+    font-size: 16px;
+    padding: 10px 12px;
+    margin: 0;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: center;
+    direction: rtl;
+    border: 1px solid rgba(0,0,0,0.2);
+    transition: all 0.25s ease;
+
+    /* צבעים משופרים לקריאות */
+    color: #006400; /* ירוק כהה לטקסט */
+    background-color: rgba(144, 238, 144, 0.25); /* ירוק בהיר עם יותר ניגודיות */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5); /* צל קל לטקסט */
+}
+
+#answers h1:hover {
+    transform: translateY(-3px);
+    background-color: rgba(144, 238, 144, 0.5); /* רקע בהיר יותר בריחוף */
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+/* מיכל הצגים בצד (טיימר וניקוד) */
+#side-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* טיימר וניקוד */
+#timer, #score {
+    width: 140px;
+    height: 110px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;  /* מוקטן כדי לא לצאת מהקופסה */
+    font-weight: bold;
+    color: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    overflow: hidden; /* מוודא שהמספרים לא ייצאו */
+    text-align: center;
+}
+
+/* צבעים שונים */
+#timer {
+    background-color: rgba(255, 140, 0, 0.8);
+}
+
+#score {
+    background-color: rgba(50, 205, 50, 0.8);
+}
+
+/* קישור סיום המשחק */
+a {
+    margin-top: 30px;
+    font-size: 30px;
+    text-decoration: none;
+    color: #ff4500;
+    background-color: rgba(255,255,255,0.1);
+    padding: 10px 20px;
+    border-radius: 12px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+a:hover {
+    background-color: rgba(255,255,255,0.25);
+    transform: scale(1.05);
+}
+
+/* ריספונסיביות למסכים קטנים */
+@media (max-width: 900px) {
+    #game-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    #base {
+        width: 90%;
+        padding: 20px 15px;
+    }
+    #question {
+        font-size: 26px;
+        margin-bottom: 20px;
+    }
+    #answers h1 {
+        font-size: 18px;
+        padding: 8px 12px;
+    }
+    #timer, #score {
+        width: 120px;
+        height: 60px;
+        font-size: 24px;
+    }
+    a {
+        font-size: 26px;
+        padding: 6px 12px;
+    }
+}

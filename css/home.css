@@ -1,0 +1,31 @@
+body {
+    background-image: url(../img/006a442c-ed52-4d09-8dab-a88c5eaadf72.png);
+    background-size: 100%;
+    background-attachment: fixed;
+}
+#a{
+    font-size: 100px;
+    margin-left: 200px;
+    margin-top: 130px;
+    animation-name:color;
+    animation-duration:10s;
+
+}
+#a,a{
+    text-decoration-line:none;
+    color: greenyellow;
+    animation-name:color;
+    animation-duration:6s;
+}
+
+@keyframes color{
+    from{
+        color:white;
+    }
+    to {
+        color:greenyellow;
+    }
+}
+
+
+

@@ -1,0 +1,114 @@
+/* body{
+    background-image: url(../img/666.jpg);
+    background-size: 100%;
+    background-attachment: fixed;
+}
+h1{
+    color:rgb(132, 0, 255);
+    font-size: 70px;
+    font-family:Ink Free ;
+    text-align: center;
+}
+a{
+    color:white;
+    font-size: 30px;
+    padding-left: 230px;
+    font-family:Ink Free ;
+    text-decoration-line:none;
+}
+
+div{
+    width: 50%;
+    height: 80%;
+    margin: auto;
+    -webkit-animation-name: animatetop;
+    -webkit-animation-duration: 0.4s;
+    animation-name: animatetop;
+    animation-duration: 0.4s;
+}
+  
+@-webkit-keyframes animatetop {
+    from {
+      top: 0;
+      opacity: 1
+    }
+  
+    to {
+      top: 0;
+      opacity: 1
+    }
+  }
+  
+  @keyframes animatetop {
+    from {
+      top: -300px;
+      opacity: 0
+    }
+  
+    to {
+      top: 0;
+      opacity: 1
+    }
+  } */
+    /* body{
+    background-image: url(../img/666.jpg);
+    background-size: 100%;
+    background-attachment: fixed;
+}
+  /* גוף הדף */
+body {
+  background-image: url(../img/666.jpg);
+  background-size: 100%;
+  background-attachment: fixed;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* מיכל התוכן */
+#enter {
+  background-color: rgba(255, 255, 255, 0.15); /* רקע שקוף עדין */
+  padding: 50px 40px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px); /* מטשטש את הרקע */
+  animation: fadeIn 0.6s ease-out;
+}
+
+/* כותרת */
+h1 {
+  color: #fff;
+  font-size: 60px;
+  margin-bottom: 40px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+/* כפתור לשחק שוב */
+a {
+  display: inline-block;
+  font-size: 28px;
+  color: #4a00e0;
+  background-color: #fff;
+  padding: 15px 40px;
+  border-radius: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  background-color: #4a00e0;
+  color: #fff;
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* אנימציה */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
